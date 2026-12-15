@@ -1,0 +1,81 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS system files
+.DS_Store
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+*.exe
+*.msi
+
+# Python packaging
+*.egg-info/
+.eggs/
+*.egg
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+logs/
+temp/
+tmp/
+
+# Captured background (privacy)
+assets/background.jpg
+
+# Downloaded ML models
+assets/models/*.task
+assets/models/*.tflite
+assets/models/*.onnx
+
+# User-specific settings
+settings.json
+user_settings.json
+
+# Recordings and screenshots
+recordings/
+screenshots/
+
+# Temporary diagnostic scripts
+test_audio_routing.py
+test_audio_devices.py
+test_audio_mixer.py
+test_cable_output.py
+test_virtual_camera.py
+test_segmentation.py
+test_sprites.py
